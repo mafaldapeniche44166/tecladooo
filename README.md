@@ -18,7 +18,7 @@ is a diy-ish project to create our very own mechanical keyboard. Custom keyboard
 
 1\. Clone the repo
 
-2\. Open the project in KiCad
+2\. Open the project in KiCad -- version 10.0.8
 
 
 
@@ -39,4 +39,14 @@ cd scottokeebs
 git sparse-checkout set Extras/ScottoKicad
 
 git checkout
+
+
+
+\## How to setup Kicad version used (KiCad EDA 10.0.8) PATHS correctly:
+
+
+
+1. Preferences -> Configure Paths -> choose FOLDER ScottoKeebs/Extras/ScottoKicad
+2. Preferences -> Manage Symbol libraries -> choose FILE ScottoKeebs/Extras/ScottoKicad/symbols/.symb
+3. Preferences -> Manage Footprints libraries -> choose FILE ScottoKeebs/Extras/ScottoKicad/symbols/.symb
 
