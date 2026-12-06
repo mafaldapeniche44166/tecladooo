@@ -88,7 +88,6 @@
 		)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "016bfa75-40ce-4176-ac2f-7832fd585afa")
 		(at 124.65 52.325 180)
@@ -416,7 +415,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "0224c9e7-e8df-4683-81c6-498e84028e53")
 		(at 29.4 80.9 180)
@@ -744,7 +742,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "0264c0a7-7f36-4620-9dc0-37650f6d7b64")
 		(at 208.6 131.725 -90)
@@ -882,7 +879,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "05333432-1421-4e58-99f4-37440c2c498d")
 		(at 113.35 55.525 -90)
@@ -1711,7 +1707,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "073ca84c-58c3-452d-ad8d-7ef9ceac8d65")
 		(at 151.45 55.525 -90)
@@ -1849,7 +1844,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "07eb94df-679c-4bf8-95df-10b7ab4d7caf")
 		(at 132.4 112.675 -90)
@@ -1987,7 +1981,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "0804a4c1-1de1-4941-be0f-c09ea3a622d0")
 		(at 56.2 131.725 -90)
@@ -2125,7 +2118,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "084e6c86-b033-4485-a0ec-34f7eafa4db9")
 		(at 143.7 90.425 180)
@@ -2453,7 +2445,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "09830126-c33b-4c33-990c-4d1a95dc3e43")
 		(at 75.25 93.625 -90)
@@ -2591,7 +2582,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "0bb0b7de-8ee7-4cfc-bff2-50be221e5f27")
 		(at 37.15 55.525 -90)
@@ -2729,7 +2719,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "0c9c9b20-3162-4997-bd80-2d05e1ce0c2b")
 		(at 86.55 57.025)
@@ -2959,7 +2948,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "0cd67dd7-69cd-4e22-9fc5-b9a9296ce1b7")
 		(at 29.4 128.525 180)
@@ -3287,7 +3275,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "0e9217ec-190f-4b73-b908-3f6f19df8ff6")
 		(at 189.55 55.525 -90)
@@ -3425,7 +3412,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "0eda9efb-d5b6-4986-ba77-fcd3b3c4f046")
 		(at 208.6 55.525 -90)
@@ -3563,7 +3549,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "0ef5e80a-71a7-481a-b14b-8293ed682f35")
 		(at 181.8 90.425 180)
@@ -3891,7 +3876,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "105e848c-494c-4677-9ff9-b831f2cbfa68")
 		(at 132.4 93.625 -90)
@@ -4029,7 +4013,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "107c7004-fd1f-45a6-a0c9-be030ff1f696")
 		(at 200.85 133.225)
@@ -4259,7 +4242,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "1259119c-b478-479c-bf55-27b0790fd284")
 		(at 172.275 128.525 180)
@@ -4587,7 +4569,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "1279916d-ebf7-42c5-ac27-caf977add9c5")
 		(at 67.5 52.325 180)
@@ -4915,7 +4896,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "135ec725-98f5-4f13-818a-69ff46b6c85b")
 		(at 67.5 57.025)
@@ -5145,7 +5125,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "13c07ffe-6709-4252-91e2-e07e530bff5e")
 		(at 124.65 57.025)
@@ -5375,7 +5354,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "144f517c-cee6-4955-9307-f5e9758ba1f9")
 		(at 227.65 55.525 -90)
@@ -5513,7 +5491,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "1626b976-ebb5-4be0-9cff-a83735ea29ca")
 		(at 105.6 133.225)
@@ -5743,7 +5720,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "165e3235-1275-47a2-b498-7b4910fafed5")
 		(at 219.9 52.325 180)
@@ -6071,7 +6047,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "17b1225c-4903-45c8-aaff-84ae3f34b19b")
 		(at 238.95 133.225)
@@ -6301,7 +6276,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "1831c225-d8cd-4113-8ea4-5a37bd47b8fd")
 		(at 151.45 93.625 -90)
@@ -6439,7 +6413,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "1db37831-bf10-4ef2-9b9b-a036d2a211db")
 		(at 208.6 93.625 -90)
@@ -6577,7 +6550,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "1fa9c962-7a54-4e66-b34e-7da08d42f4ab")
 		(at 258 57.025)
@@ -6807,7 +6779,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "210ee360-eab5-40ae-9406-128148f5850d")
 		(at 162.75 95.125)
@@ -7037,7 +7008,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "2147c388-5b51-4ccf-a514-de816d500ca2")
 		(at 86.55 128.525 180)
@@ -7365,7 +7335,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "24062a3d-9218-4d61-a5f7-378b5125c563")
 		(at 258 133.225)
@@ -7595,7 +7564,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "24bc84e5-ef45-48d5-826b-be5b218d322b")
 		(at 238.95 71.375 180)
@@ -7923,7 +7891,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "24e0e373-11fe-4e6a-92e2-8d0eb9e64ef3")
 		(at 170.5 112.675 -90)
@@ -8061,7 +8028,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "252faccc-6f19-47b3-9804-969a111a42c2")
 		(at 265.75 55.525 -90)
@@ -8199,7 +8165,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "254e82cf-ceda-43e7-880b-3a148db716f1")
 		(at 265.75 93.625 -90)
@@ -8337,7 +8302,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "25831bd0-ebd1-4384-aae1-0586d39348f1")
 		(at 48.45 57.025)
@@ -8567,7 +8531,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "26f124cf-2494-4edb-aa72-0c2d18607ff1")
 		(at 143.7 57.025)
@@ -8797,7 +8760,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "28169203-cdc2-40a9-942a-6b35c68cabb6")
 		(at 48.45 71.375 180)
@@ -9125,7 +9087,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "28abf7fc-2984-48da-96c8-24d4e40ab3a0")
 		(at 181.8 95.125)
@@ -9355,7 +9316,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "2aadd029-2f58-4918-9dc5-9866f2e3c4e8")
 		(at 162.75 90.425 180)
@@ -9683,7 +9643,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "2d33aba3-4e6d-48af-b200-a8366633bb86")
 		(at 94.3 93.625 -90)
@@ -9821,7 +9780,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "32c06f47-0589-4f7e-8ec2-59a053797723")
 		(at 67.5 71.375 180)
@@ -10149,7 +10107,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "338f7ad1-6125-42fe-94fe-48f410f51e20")
 		(at 143.7 95.125)
@@ -10379,7 +10336,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "340579b0-770c-4f67-91d2-8ca6ee211e54")
 		(at 56.2 112.675 -90)
@@ -10517,7 +10473,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "376b89f9-a787-4be4-8cd6-19283fa3386d")
 		(at 200.85 52.325 180)
@@ -10845,7 +10800,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "38c63084-1483-41d9-b643-51e7bfba338f")
 		(at 162.75 109.475 180)
@@ -11173,7 +11127,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "399d6f2b-32d9-442d-bb87-53182ad07ff7")
 		(at 162.75 52.325 180)
@@ -11501,7 +11454,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "3dc0fb75-8c84-4877-a3b7-9380b504cc3e")
 		(at 227.65 131.725 -90)
@@ -11639,7 +11591,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "3df17933-f063-4513-b7db-e14246c512fd")
 		(at 94.3 74.575 -90)
@@ -11777,7 +11728,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "3e441077-1ac0-41ba-9e43-0e8ebf0ff048")
 		(at 67.5 76.075)
@@ -12007,7 +11957,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "402d98aa-e297-42bb-af7c-14fc959018b4")
 		(at 238.95 90.425 180)
@@ -12335,7 +12284,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "4354662c-36c4-4dfa-8d3c-379b61aecfa3")
 		(at 151.45 74.575 -90)
@@ -12473,7 +12421,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "447bd3ec-e879-491d-b145-937cff527f13")
 		(at 56.2 74.575 -90)
@@ -12611,7 +12558,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "47060188-420a-4ca1-bf7d-b708f8db6784")
 		(at 105.6 95.125)
@@ -12841,7 +12787,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "4754b48e-9dc1-43fc-8211-6c7981c9f110")
 		(at 180.025 131.725 -90)
@@ -12979,7 +12924,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "4be393e4-352b-42ec-967c-2fe354c12ec2")
 		(at 86.55 90.425 180)
@@ -13307,7 +13251,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "4c3f3a58-f9bf-4d94-9590-5b3c47f380fa")
 		(at 238.95 95.125)
@@ -13537,7 +13480,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "523fea11-150a-4eb3-bd0e-8cf97fcec95a")
 		(at 48.45 95.125)
@@ -13767,7 +13709,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "52761568-1113-4771-990c-c8945bf2baea")
 		(at 258 95.125)
@@ -13997,7 +13938,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "53c13283-a3a4-4ac9-9079-dc7088d143c9")
 		(at 86.55 71.375 180)
@@ -14325,7 +14265,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "584a5f13-c855-4f6d-aa56-6908799f36cf")
 		(at 105.6 76.075)
@@ -14555,7 +14494,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "58a0d709-11de-4fb4-b8ca-bbb9592116cd")
 		(at 37.15 84.1 -90)
@@ -14693,7 +14631,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "58a69aa9-e282-4254-8f6e-6bab04cf72c8")
 		(at 258 128.525 180)
@@ -15021,7 +14958,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "590fdf05-aaeb-414e-8a6c-8a175e6e3b8c")
 		(at 258 52.325 180)
@@ -15349,7 +15285,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "5a6469ff-fa6e-4869-afa8-432d75aaf63e")
 		(at 246.7 112.675 -90)
@@ -15487,7 +15422,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "5ab25e72-29d6-4d6f-ab3d-84be979afb62")
 		(at 132.4 55.525 -90)
@@ -15625,7 +15559,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "5c2dfeb1-ef99-4671-9d83-c80ebc534b41")
 		(at 48.45 133.225)
@@ -15855,7 +15788,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "5d8837a2-65d9-436a-b42b-5b59505954b4")
 		(at 162.75 71.375 180)
@@ -16183,7 +16115,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "61b3ed5a-c8d0-420b-97b9-c2e137009c95")
 		(at 132.4 74.575 -90)
@@ -16321,7 +16252,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "61f3cf53-d03f-4d0d-aeac-63d3aae16f43")
 		(at 258 76.075)
@@ -16551,7 +16481,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "6371e46b-fddd-49fd-8532-951ff779438b")
 		(at 238.95 52.325 180)
@@ -16879,7 +16808,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "65acba66-6b9c-4e9e-a828-62787a4096a3")
 		(at 200.85 95.125)
@@ -17109,7 +17037,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "66bff9a1-e3fb-4d7a-b92a-9b3048d53647")
 		(at 113.35 131.725 -90)
@@ -17247,7 +17174,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "68557918-f179-42a5-a857-24e4b7dce4da")
 		(at 181.8 57.025)
@@ -17477,7 +17403,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "6b5e8d37-5c97-4066-86c8-386c3741fcf0")
 		(at 86.55 109.475 180)
@@ -17805,7 +17730,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "6c1edbc5-73af-4493-b7f5-f55d2e400e1c")
 		(at 181.8 71.375 180)
@@ -18133,7 +18057,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "6da81f11-0d2a-46cc-8923-2f54f0c2ce52")
 		(at 113.35 112.675 -90)
@@ -18271,7 +18194,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "749fc38c-226b-4e1c-94d9-9e67f5c5e7b9")
 		(at 238.95 76.075)
@@ -18501,7 +18423,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "7500346a-1a2c-412e-9c66-f5ea224ff595")
 		(at 258 71.375 180)
@@ -18829,7 +18750,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "75851826-73b2-42da-8577-dcc84eed061f")
 		(at 219.9 71.375 180)
@@ -19157,7 +19077,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "795b765b-d969-4fe1-85cb-2e54d99adc52")
 		(at 48.45 76.075)
@@ -19387,7 +19306,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "7c3c1a5e-d7fd-4438-90ce-0e7087d59621")
 		(at 151.45 112.675 -90)
@@ -19525,7 +19443,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "7c4ac5ff-a952-49c6-b901-189ce1dd3848")
 		(at 113.35 93.625 -90)
@@ -19663,7 +19580,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "7e6a1375-94cf-4983-b9f9-a7f4f5f8b6a9")
 		(at 75.25 112.675 -90)
@@ -19801,7 +19717,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "7e844538-7b5b-419d-b70d-ab146b910c41")
 		(at 29.4 114.175)
@@ -20031,7 +19946,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "7e899bb6-e674-47d0-83e4-03fbfdb1b99c")
 		(at 124.65 76.075)
@@ -20261,7 +20175,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "8019725c-9107-4da8-b676-0d9a9bab73bf")
 		(at 219.9 128.525 180)
@@ -20589,7 +20502,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "803c26ab-c07e-49c3-b0e0-75b80246df78")
 		(at 113.35 74.575 -90)
@@ -20727,7 +20639,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "80654c76-110d-4c77-9001-6d2c2d73a5dd")
 		(at 94.3 112.675 -90)
@@ -20865,7 +20776,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "825299df-3be9-476e-92aa-54faa4bb862f")
 		(at 67.5 128.525 180)
@@ -21193,7 +21103,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "82862662-2207-4e08-8e7b-b9d7ec79b239")
 		(at 67.5 90.425 180)
@@ -21521,7 +21430,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "837c1eea-7625-4f3c-a37e-60245ed2dc72")
 		(at 56.2 55.525 -90)
@@ -21659,7 +21567,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "847ed320-cebd-4265-beb7-6255ee43bfef")
 		(at 143.7 109.475 180)
@@ -21987,7 +21894,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "8512f052-5ab2-4d71-9e3f-4c018f5a2c81")
 		(at 67.5 114.175)
@@ -22217,7 +22123,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "85433dc7-9811-4adb-b303-18870fc83981")
 		(at 143.7 52.325 180)
@@ -22545,7 +22450,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "89c6a0eb-c86d-4263-896e-5f0e99d53b5c")
 		(at 29.4 52.325 180)
@@ -22873,7 +22777,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "8a15df94-943c-4b4e-9337-58e4739e18e7")
 		(at 105.6 71.375 180)
@@ -23201,7 +23104,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "8a6732fe-42c6-403b-841f-8f77e13788f0")
 		(at 238.95 57.025)
@@ -23431,7 +23333,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "8bd0c5c8-faf0-4420-8ec9-a653248aebe1")
 		(at 208.6 74.575 -90)
@@ -23569,7 +23470,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "8cad9298-6cd2-4021-afae-dcddc2cefaac")
 		(at 48.45 90.425 180)
@@ -23897,7 +23797,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "8d04499c-bb08-4291-85ef-e3f5025ec9c9")
 		(at 208.6 112.675 -90)
@@ -24035,7 +23934,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "8d8783de-563d-4fd9-ae99-b194dbcc4f06")
 		(at 265.75 74.575 -90)
@@ -24173,7 +24071,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "8f6457b3-524c-4a5f-a7f1-e5a39a1ad022")
 		(at 105.6 114.175)
@@ -24403,7 +24300,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "90dc1021-bf56-43ee-93be-7e24e74cca08")
 		(at 219.9 90.425 180)
@@ -24731,7 +24627,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "929ffa42-8e10-4999-8f84-fe4308280c55")
 		(at 200.85 90.425 180)
@@ -25059,7 +24954,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "93862987-2720-4712-8496-b07971b759ef")
 		(at 37.15 131.725 -90)
@@ -25197,7 +25091,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "9545b838-239f-4f3b-8a89-f73a97969fd8")
 		(at 238.95 114.175)
@@ -25427,14 +25320,13 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "97848bde-995c-4ad8-bc9b-0abbd251dda0")
 		(at 141.925 131.725 -90)
 		(property "Reference" "D57"
 			(at 0 0 90)
 			(layer "F.SilkS")
-			(uuid "2026d597-e089-4951-b06b-ea3f23f6f75d")
+			(uuid "7c1fa423-53f2-44dc-b136-24fa90e856ab")
 			(effects
 				(font
 					(size 1 1)
@@ -25445,7 +25337,7 @@
 		(property "Value" ""
 			(at 0 0 90)
 			(layer "B.Fab")
-			(uuid "113e145d-1288-4a65-a1d7-593af2f65bd1")
+			(uuid "a5ee83ff-1039-4d58-8468-b8c9be0fce1d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25457,7 +25349,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "fd0a0005-258f-4044-967e-2c0a99ec113b")
+			(uuid "7a94663b-36ae-42be-9e2a-4b28ba6cfb01")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25469,7 +25361,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1cc43ba4-933a-44bc-b51d-36ce7fbc843e")
+			(uuid "e77a1330-ff4f-4963-a4d3-95a8040c3a5c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25565,7 +25457,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "978969d9-7238-470f-8c73-7dca44377445")
 		(at 246.7 93.625 -90)
@@ -25703,7 +25594,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "97cfa256-6672-47b8-a2cd-e30009367e88")
 		(at 265.75 112.675 -90)
@@ -25841,7 +25731,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "98c415b1-f895-4d7b-b3ed-2b9825b077d0")
 		(at 67.5 95.125)
@@ -26071,7 +25960,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "997569d6-a953-4877-8e5e-2bc68f584e11")
 		(at 94.3 55.525 -90)
@@ -26209,7 +26097,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "9a580bab-4558-4fa9-b6f3-6c5f102860b0")
 		(at 265.75 131.725 -90)
@@ -26347,7 +26234,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "9a5cd691-8d0b-4a87-9885-83ff8360a538")
 		(at 219.9 95.125)
@@ -26577,7 +26463,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "9a814939-262c-4727-a5cf-13a3b089748b")
 		(at 227.65 74.575 -90)
@@ -26715,7 +26600,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "9b8bd72f-1e49-4389-9596-a3e83f5c3b9e")
 		(at 48.45 52.325 180)
@@ -27043,7 +26927,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "9cd12637-d4e7-47d1-b533-18fe0a6d0c52")
 		(at 227.65 93.625 -90)
@@ -27181,7 +27064,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "9cd6a5e7-f4a1-4e7e-b4a7-208242847c1f")
 		(at 105.6 57.025)
@@ -27411,7 +27293,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "9d716ba3-2c72-4f35-9ce9-33956c730eaf")
 		(at 124.65 90.425 180)
@@ -27739,7 +27620,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "9fc16aa1-e04c-4541-93e1-e08292a8b86f")
 		(at 181.8 52.325 180)
@@ -28067,7 +27947,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "9fcb008b-950c-4ee7-b293-7ec743d25c2b")
 		(at 48.45 109.475 180)
@@ -28395,7 +28274,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "a3d49d45-83bd-47b4-b47d-8b722f68e742")
 		(at 94.3 131.725 -90)
@@ -28533,7 +28411,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "a5fd8d9c-dcc3-4ec9-b55e-2c9f7b2eee48")
 		(at 181.8 114.175)
@@ -28763,7 +28640,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "a619c0f4-a0c2-40fe-8bef-ec1c3fbada0f")
 		(at 200.85 57.025)
@@ -28993,7 +28869,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "a686c2f0-6cda-4786-8f34-33b3efe65db4")
 		(at 67.5 133.225)
@@ -29223,7 +29098,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "a7029551-375a-4acd-849c-4df83960f17e")
 		(at 29.4 57.025)
@@ -29453,7 +29327,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "a761757e-cbba-4ec4-b87c-12e64675eea3")
 		(at 219.9 109.475 180)
@@ -29781,7 +29654,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "a76c4c5e-9572-4735-8101-069617825583")
 		(at 105.6 128.525 180)
@@ -30109,14 +29981,13 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "a958f2e6-814e-43ff-a894-bbb98f261bd0")
 		(at 134.175 128.525 180)
 		(property "Reference" "LED57"
 			(at -4.75 0 90)
 			(layer "F.SilkS")
-			(uuid "c65ab261-3729-469c-990f-b7d60dc78c8e")
+			(uuid "1bd7fc66-ef70-434a-9ed0-aeba4fd4b352")
 			(effects
 				(font
 					(size 1 1)
@@ -30127,7 +29998,7 @@
 		(property "Value" ""
 			(at 0 0 0)
 			(layer "B.Fab")
-			(uuid "14199a40-4a2d-4ef5-91e9-f2c527a52165")
+			(uuid "f3f20b2e-987e-4bb4-9720-8293eb0b1a77")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30139,7 +30010,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2f5e9e32-3718-4efb-ab44-e782fef59db5")
+			(uuid "151ba47c-1abb-405c-b6f8-88dca00bc9b6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30151,7 +30022,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "02a055ad-ed71-4a2d-8cc2-ba379eebab31")
+			(uuid "a01f6139-fc04-4510-b91e-460c42e0594e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30437,7 +30308,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "a9e3a1f5-bd0d-48ad-bcbf-e4a2a93ef634")
 		(at 200.85 76.075)
@@ -30667,7 +30537,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "adb15ae0-f17c-48b3-a821-c4e83ebb3d5e")
 		(at 181.8 109.475 180)
@@ -30995,7 +30864,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "afb20bf6-e30c-4efc-ae36-9cde20365003")
 		(at 258 109.475 180)
@@ -31323,7 +31191,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "b21124a1-f177-4682-9b8b-7123b2af0610")
 		(at 219.9 133.225)
@@ -31553,7 +31420,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "b2622821-b8bf-498c-a843-166785fda7a3")
 		(at 86.55 76.075)
@@ -31783,7 +31649,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "b3f49b84-e470-4553-b2f3-986a09fd0ea5")
 		(at 143.7 76.075)
@@ -32013,7 +31878,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "b6da0fa9-9c5b-46c5-8197-8c4371af4062")
 		(at 124.65 95.125)
@@ -32243,7 +32107,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "b926aa5b-ae67-40a6-8814-fe3d288bc7a1")
 		(at 37.15 112.675 -90)
@@ -32381,7 +32244,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "b9e4f6d3-cd94-4a98-8435-1b8f174be046")
 		(at 246.7 131.725 -90)
@@ -32519,7 +32381,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "bbe1fd46-b84c-4283-bf24-613452691e53")
 		(at 105.6 90.425 180)
@@ -32847,7 +32708,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "bd15cec9-3013-4eb8-a896-654c4ce9940b")
 		(at 29.4 133.225)
@@ -33077,7 +32937,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "bee05ed3-6d61-47dd-a924-c213eadfc3a1")
 		(at 105.6 109.475 180)
@@ -33405,7 +33264,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "c1ad4f8d-2a2c-4a2d-aa05-3432780018b8")
 		(at 200.85 109.475 180)
@@ -33733,7 +33591,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "c2d639eb-a527-4bb5-839e-d45ec4bad264")
 		(at 48.45 128.525 180)
@@ -34061,7 +33918,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "c3a3e583-37fc-4a70-88a9-124ed2f61432")
 		(at 258 114.175)
@@ -34291,7 +34147,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "cc2f398f-e9bf-4ab0-bdbd-7ca951f1e968")
 		(at 170.5 93.625 -90)
@@ -34429,7 +34284,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "cd6241f4-4323-43db-9c19-dd399c7d7793")
 		(at 246.7 55.525 -90)
@@ -34567,7 +34421,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "cf763c27-554e-46f3-90fd-9a41a2bc5a92")
 		(at 143.7 114.175)
@@ -34797,7 +34650,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "cf88a312-aceb-4194-8361-bd17f1b68bac")
 		(at 189.55 93.625 -90)
@@ -34935,7 +34787,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "d1a575e2-556d-4cee-abf0-e0b1a54b4237")
 		(at 67.5 109.475 180)
@@ -35263,7 +35114,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "d1a6c17e-bff3-4191-a416-e260b1b34ce9")
 		(at 172.275 133.225)
@@ -35493,7 +35343,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "d1cacfcf-24e2-4887-a4c3-3d73dfa06bc8")
 		(at 219.9 57.025)
@@ -35723,7 +35572,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "d26ff599-c224-48b5-8f53-cb63f6255ed7")
 		(at 29.4 109.475 180)
@@ -36051,7 +35899,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "d38cd50b-24af-417d-b388-0deae9e3fb2a")
 		(at 124.65 109.475 180)
@@ -36379,7 +36226,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "d4f6b1f3-78d7-4499-86e6-f157ce99489e")
 		(at 75.25 74.575 -90)
@@ -36517,7 +36363,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "d7271418-c34e-4e5f-ab12-77e35eadab5c")
 		(at 189.55 74.575 -90)
@@ -36655,7 +36500,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "d91d4bfa-9c4f-4f2f-9eef-b0070171b157")
 		(at 162.75 76.075)
@@ -36885,7 +36729,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "daae4a0e-8382-4064-9ecf-9093a73871ce")
 		(at 86.55 52.325 180)
@@ -37213,14 +37056,13 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "dbb7a747-197a-412b-a847-822779de128a")
 		(at 134.175 133.225)
 		(property "Reference" "S57"
 			(at 0 -8.8 0)
 			(layer "F.SilkS")
-			(uuid "e6ca8e92-32ca-4b39-9380-6fc362a93e58")
+			(uuid "e16c062e-e49a-4481-a5e6-b8c16bd2c7ed")
 			(effects
 				(font
 					(size 1 1)
@@ -37231,7 +37073,7 @@
 		(property "Value" ""
 			(at 0 0 0)
 			(layer "B.Fab")
-			(uuid "5d4312ce-403e-4302-9398-6071701aef6d")
+			(uuid "d9be2b1d-81a3-47d1-8a32-3fc0c91569e5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37243,7 +37085,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "fb216427-b6d7-4d92-9028-338f9c1cb524")
+			(uuid "1ee05a7a-0653-4de6-987b-cf4ad6989e6d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37255,7 +37097,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "38924355-d7bc-4e99-afff-e85064bcdd97")
+			(uuid "cd7f8f29-dcd9-4df3-b100-3655e2122897")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37443,7 +37285,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "dd652d20-a369-4f84-8033-20a8e487f5b6")
 		(at 200.85 128.525 180)
@@ -37771,7 +37612,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "de9783a3-896b-48a7-a569-0b403617b6b8")
 		(at 189.55 112.675 -90)
@@ -37909,7 +37749,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "dea768dd-ec06-4652-a6c6-5878d7ba94bf")
 		(at 86.55 95.125)
@@ -38139,7 +37978,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "dec0ecab-51aa-43b4-954b-c61f29c08dfe")
 		(at 75.25 55.525 -90)
@@ -38277,7 +38115,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "e228f9a9-ec4f-4e99-95f5-9eaa7dbc30c3")
 		(at 124.65 114.175)
@@ -38507,7 +38344,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "e36fb59c-e90b-44c3-a0ac-df7bd5372c77")
 		(at 238.95 128.525 180)
@@ -38835,7 +38671,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "e40b05e5-0ef3-4826-98f8-2a326b6a97b5")
 		(at 219.9 114.175)
@@ -39065,7 +38900,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "e7036641-f2ed-4d64-92a0-44000a8034a0")
 		(at 105.6 52.325 180)
@@ -39393,7 +39227,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "e815ad40-52c9-4d22-993a-b7326cd573a6")
 		(at 200.85 114.175)
@@ -39623,7 +39456,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "e97300c4-32b4-4518-91e7-36502c0bc0be")
 		(at 75.25 131.725 -90)
@@ -39761,7 +39593,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "ea7d382c-de33-48a0-bf75-8c908d929a47")
 		(at 258 90.425 180)
@@ -40089,7 +39920,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "eb7044c1-d4e4-47e6-93ca-8a22cb43c428")
 		(at 162.75 114.175)
@@ -40319,7 +40149,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "ec18015a-3906-4f45-83c4-e7d50e894ef9")
 		(at 86.55 114.175)
@@ -40549,7 +40378,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "ecdab953-86eb-44ef-8f8a-cb230f09083c")
 		(at 48.45 114.175)
@@ -40779,7 +40607,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "ed2ecff9-6fcb-4475-8482-c7197e45a3cd")
 		(at 181.8 76.075)
@@ -41009,7 +40836,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "ed7ee6b0-2312-4183-a149-cf6c4f5feb07")
 		(at 124.65 71.375 180)
@@ -41337,7 +41163,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "edd860f5-901e-4a63-b91d-c2b3d4e43eba")
 		(at 219.9 76.075)
@@ -41567,7 +41392,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "eeb896f8-af39-4b85-9394-8e376c40346c")
 		(at 227.65 112.675 -90)
@@ -41705,7 +41529,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "efb63efd-0b94-4957-b79f-95c867c92ce3")
 		(at 170.5 74.575 -90)
@@ -41843,7 +41666,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "f01741a6-2f46-4dc6-bde9-ddc7db5417ad")
 		(at 143.7 71.375 180)
@@ -42171,7 +41993,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "f2c356e3-fc38-4f99-9dd7-4ba99b6c808b")
 		(at 162.75 57.025)
@@ -42401,7 +42222,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "f77d5b20-b974-4c35-94e4-38d5e36e6969")
 		(at 238.95 109.475 180)
@@ -42729,7 +42549,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "f86e4606-a54d-4d09-bbdc-7a9e14985632")
 		(at 170.5 55.525 -90)
@@ -42867,7 +42686,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "fa4cefcf-d887-4034-b879-9aaea2806f25")
 		(at 246.7 74.575 -90)
@@ -43005,7 +42823,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "fa5cd491-525b-4307-ba54-acebec36625d")
 		(at 86.55 133.225)
@@ -43235,7 +43052,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:diode_tht_sod123"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "fac5951b-16e4-4997-bf79-642acb6cd074")
 		(at 56.2 93.625 -90)
@@ -43373,7 +43189,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:led_SK6812mini-e (per-keysingle-side)"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "fc41a50b-2444-45e6-88b6-88f8b7d06435")
 		(at 200.85 71.375 180)
@@ -43701,7 +43516,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "ceoloide:switch_choc_v1_v2"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "ff91212f-f41e-4131-affe-d1db928c3134")
 		(at 29.4 85.6)
