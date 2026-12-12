@@ -3,4 +3,5 @@ tecladooo-kicad/.history/
 *.lck
 .DS_Store
 tecladooo-kicad/.DS_Store
-tecladooo-kicad/tecladooo-kicad-backups/
+tecladooo-kicad/tecladooo-kicad-backups
+tecladooo-kicad/*.lck
