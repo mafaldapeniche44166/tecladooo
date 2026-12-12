@@ -1,3 +1,6 @@
 scottokeebs/
 tecladooo-kicad/.history/
 *.lck
+.DS_Store
+tecladooo-kicad/.DS_Store
+tecladooo-kicad/tecladooo-kicad-backups/
