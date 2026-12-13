@@ -21052,7 +21052,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 264.668 529.59 0)
 			(hide yes)
 			(show_name no)
@@ -22487,7 +22487,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 338.328 533.4 0)
 			(hide yes)
 			(show_name no)
@@ -23533,7 +23533,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_THT:L_Axial_L12.8mm_D5.8mm_P20.32mm_Horizontal_Fastron_HBCC"
 			(at 203.2 527.05 0)
 			(hide yes)
 			(show_name no)
@@ -24017,7 +24017,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 195.2752 534.67 0)
 			(hide yes)
 			(show_name no)
@@ -24258,7 +24258,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 401.32 528.828 0)
 			(hide yes)
 			(show_name no)
@@ -28016,7 +28016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:reset_switch_tht_top"
+		(property "Footprint" "Button_Switch_THT:SW_SPST_Omron_B3F-315x_Angled"
 			(at 148.59 501.65 0)
 			(hide yes)
 			(show_name no)
@@ -31218,7 +31218,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 276.098 528.32 0)
 			(hide yes)
 			(show_name no)
@@ -31771,7 +31771,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 170.18 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -31852,7 +31852,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 264.668 538.48 0)
 			(hide yes)
 			(show_name no)
@@ -32322,7 +32322,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT25_DIO"
+		(property "Footprint" "74AHCT1G125W5-7:SOT25_DIO"
 			(at 340.36 524.51 0)
 			(hide yes)
 			(show_name no)
@@ -33859,7 +33859,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TSOT23-8_MP3414A_MNP"
+		(property "Footprint" "MP3414AGJ-P:TSOT23-8_MP3414A_MNP"
 			(at 214.63 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -35867,7 +35867,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
 			(at 405.13 517.1948 0)
 			(hide yes)
 			(show_name no)
