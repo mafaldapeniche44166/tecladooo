@@ -1553,121 +1553,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Simulation_SPICE:0"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#GND"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "0"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "0V reference potential for simulation"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "simulation"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0_0_1"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 0 -1.27) (xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "0_1_1"
-				(pin power_in line
-					(at 0 0 0)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "ul_74AHCT1G125W5-7:74AHCT1G125W5-7"
 			(pin_names
 				(offset 0.254)
@@ -2237,7 +2122,7 @@
 	)
 	(text "74AHCT1G125W5-7 | 3.3 V to 5 V data buffer"
 		(exclude_from_sim no)
-		(at 329.58 495.54 0)
+		(at 322.834 494.538 0)
 		(effects
 			(font
 				(size 2 2)
@@ -2283,7 +2168,7 @@
 	)
 	(text "Add battery connector, protection / power switch as required, and LED bypass capacitors.\nPower circuitry intentionally not populated in this base schematic."
 		(exclude_from_sim no)
-		(at 190.246 557.784 0)
+		(at 186.182 555.498 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -2292,9 +2177,20 @@
 		)
 		(uuid "95a990a8-715f-4661-bf9e-2c7231ce182a")
 	)
+	(text "ALL CAPS HERE SHOUDL BE CERAMIC!!!!"
+		(exclude_from_sim no)
+		(at 397.256 557.022 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "9c3f5cb6-1f5a-4432-9758-e74b609c34da")
+	)
 	(text "VBAT -> boost input; RGB_ENABLE -> EN; LED_5V -> output; GND common.\nAdd the reference circuit, feedback network, inductor, capacitors and EN pull-down."
 		(exclude_from_sim no)
-		(at 191.74 507.54 0)
+		(at 185.928 501.142 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -2305,7 +2201,7 @@
 	)
 	(text "MP3414AGJ-P | 1S LiPo to 5 V boost"
 		(exclude_from_sim no)
-		(at 191.74 495.54 0)
+		(at 185.928 495.554 0)
 		(effects
 			(font
 				(size 2 2)
@@ -2317,7 +2213,7 @@
 	)
 	(text "04  RESERVED FOR POWER AND RGB DATA"
 		(exclude_from_sim no)
-		(at 191.74 482.54 0)
+		(at 185.166 482.6 0)
 		(effects
 			(font
 				(size 3 3)
@@ -2585,10 +2481,22 @@
 		(uuid "a6b42237-b596-4a84-9895-b416d1aaa41c")
 	)
 	(junction
+		(at 370.84 547.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6f36c23-5762-4fd4-9971-f11313cc1045")
+	)
+	(junction
 		(at 154.94 203.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6f8d889-81e0-4c5d-9959-704e4e9005d6")
+	)
+	(junction
+		(at 359.41 547.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a83a5b1d-a0c0-4c23-bb60-bc916a5f3742")
 	)
 	(junction
 		(at 55.88 111.76)
@@ -3395,6 +3303,16 @@
 			(type default)
 		)
 		(uuid "1e9b7e83-7ac4-476e-b916-6e704c26f2f7")
+	)
+	(wire
+		(pts
+			(xy 359.41 547.37) (xy 370.84 547.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e9f9c3c-5fb4-4e42-a3e3-9ab7ea2cb15e")
 	)
 	(wire
 		(pts
@@ -4238,6 +4156,16 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 547.37) (xy 382.27 547.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40bb01e1-bba3-475c-973f-fe3d96d4944e")
+	)
+	(wire
+		(pts
 			(xy 730.25 334.01) (xy 725.17 334.01)
 		)
 		(stroke
@@ -4265,6 +4193,16 @@
 			(type default)
 		)
 		(uuid "432f33c7-cbc3-4bfe-8076-ebb1aaa0d795")
+	)
+	(wire
+		(pts
+			(xy 382.27 547.37) (xy 382.27 549.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43373c95-06d1-4bd3-ba13-58a21621d297")
 	)
 	(wire
 		(pts
@@ -4845,16 +4783,6 @@
 			(type default)
 		)
 		(uuid "600df315-a1da-433b-b92f-c14816d506a0")
-	)
-	(wire
-		(pts
-			(xy 396.24 529.59) (xy 396.24 532.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60b223a7-0e52-4dc3-95ae-4b3c4c4632e9")
 	)
 	(wire
 		(pts
@@ -5578,6 +5506,16 @@
 	)
 	(wire
 		(pts
+			(xy 354.33 547.37) (xy 359.41 547.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b43bf92-a4bc-4137-bb3f-1501521c432b")
+	)
+	(wire
+		(pts
 			(xy 458.47 280.67) (xy 463.55 280.67)
 		)
 		(stroke
@@ -5745,16 +5683,6 @@
 			(type default)
 		)
 		(uuid "8214a668-0283-4491-b920-ad21426feef5")
-	)
-	(wire
-		(pts
-			(xy 262.89 542.29) (xy 262.89 544.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "829093e5-e5ca-4834-bc19-c202288cbace")
 	)
 	(wire
 		(pts
@@ -6428,16 +6356,6 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 532.13) (xy 274.32 533.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d213b9f-b160-4ee1-bb4b-246707bccd04")
-	)
-	(wire
-		(pts
 			(xy 551.18 180.34) (xy 558.8 180.34)
 		)
 		(stroke
@@ -6555,6 +6473,16 @@
 			(type default)
 		)
 		(uuid "a08744c7-14d9-48b2-b666-20bce71b238a")
+	)
+	(wire
+		(pts
+			(xy 370.84 547.37) (xy 370.84 549.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0a1be83-5d27-41ed-86fc-85c6335c8a06")
 	)
 	(wire
 		(pts
@@ -7355,6 +7283,16 @@
 			(type default)
 		)
 		(uuid "bfaca060-6733-47ea-85a9-c206aa73b8e0")
+	)
+	(wire
+		(pts
+			(xy 359.41 547.37) (xy 359.41 549.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfc3589f-6dad-4a4e-be56-3b1fd3bee0ff")
 	)
 	(wire
 		(pts
@@ -8338,16 +8276,6 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 524.51) (xy 340.36 524.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e894a485-9329-4456-9bcf-ed637ccc807c")
-	)
-	(wire
-		(pts
 			(xy 359.41 426.72) (xy 364.49 426.72)
 		)
 		(stroke
@@ -9048,6 +8976,29 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape passive)
+		(at 340.36 524.51 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "0385266a-b0b3-41dc-8642-bfb6ef8ed869")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 340.36 524.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "LED_30"
 		(shape passive)
 		(at 626.11 339.09 180)
@@ -9312,6 +9263,28 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape passive)
+		(at 262.89 542.29 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "0a6a606b-fb8a-45b6-b042-b4221221552d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 262.89 542.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "LED_19"
 		(shape passive)
 		(at 265.43 309.88 0)
@@ -9500,6 +9473,28 @@
 		(uuid "0dbcafed-07a0-4160-88ce-ca3fdce102fe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 166.37 339.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 396.24 529.59 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "0e469e58-7563-450d-991a-bde63488386a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 396.24 529.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10874,6 +10869,28 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape passive)
+		(at 214.63 532.13 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "2d4e8fa1-dc9e-4c04-8b09-ab658e9c1728")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 214.63 532.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "C0"
 		(shape passive)
 		(at 27.94 203.2 180)
@@ -11568,6 +11585,28 @@
 		(uuid "39da5765-7f66-47d0-b0e9-7def17747194")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 27.94 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 194.31 537.21 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "3bc3d013-25fa-4821-b373-66ff1d1105a6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.31 537.21 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13184,6 +13223,28 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape passive)
+		(at 359.41 557.53 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "64798f21-12d8-4465-be4a-00b4120a9f77")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 359.41 557.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "VBAT"
 		(shape passive)
 		(at 49.53 499.11 180)
@@ -13225,6 +13286,29 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+	)
+	(global_label "LED_5V"
+		(shape passive)
+		(at 354.33 547.37 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "657958a2-0267-43ff-b480-5e84d488db0e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 354.33 547.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -15979,6 +16063,28 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape passive)
+		(at 336.55 538.48 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "a63a42b0-1f1c-4846-8d38-f890323e1d4e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 336.55 538.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "LED_5V"
 		(shape passive)
 		(at 527.05 334.01 180)
@@ -17216,6 +17322,28 @@
 	)
 	(global_label "GND"
 		(shape passive)
+		(at 274.32 532.13 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "c975cba6-15fd-4d73-a7f1-62e51b9e1b9d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 532.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
 		(at 364.49 363.22 0)
 		(effects
 			(font
@@ -17292,6 +17420,28 @@
 		(uuid "ca6702f2-fe89-4232-afc6-b4add69dcd55")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 328.93 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 406.4 518.16 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "cae2734f-f4ed-46b9-ba80-43a996c1464a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 406.4 518.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17610,6 +17760,28 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape passive)
+		(at 257.81 528.32 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "d381435f-81e3-424a-a0fe-2dda0cd6fdc5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 257.81 528.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "LED_5V"
 		(shape passive)
 		(at 427.99 334.01 180)
@@ -17754,6 +17926,28 @@
 		(uuid "d91a3649-1033-406e-878f-a45ae1f9d15f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 480.06 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 370.84 557.53 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "d9a0cf9a-5460-41f2-b567-47b45fdb071b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 370.84 557.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18040,6 +18234,28 @@
 		(uuid "e3bb3930-8887-4044-a974-561e0291d34e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 523.24 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 382.27 557.53 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "e3e5ee98-2e0d-47f4-84d6-cfcefd6b6890")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 382.27 557.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18612,6 +18828,28 @@
 		(uuid "efb59e21-f09b-46c3-8330-9b9f6da1cab1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 353.06 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 255.27 532.13 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "f187f75b-4cd1-49f1-bf9c-ded364ea8cdd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 255.27 532.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19225,7 +19463,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 764.54 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -19555,7 +19793,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 764.54 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -19633,7 +19871,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 467.36 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -19711,7 +19949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 170.18 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -19789,7 +20027,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 368.3 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -19945,7 +20183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 566.42 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -20023,7 +20261,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 170.18 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -20185,7 +20423,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 170.18 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -20341,7 +20579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 467.36 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -20575,7 +20813,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 269.24 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -20815,7 +21053,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 566.42 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -20893,7 +21131,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 665.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -20971,7 +21209,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 71.12 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -21131,7 +21369,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 269.24 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -21173,84 +21411,6 @@
 			(project "tecladooo-kicad"
 				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
 					(reference "D25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:0")
-		(at 336.55 538.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1e2e767a-afcb-4d6e-9ce6-7da17d698d34")
-		(property "Reference" "#GND08"
-			(at 336.55 543.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 336.55 535.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 336.55 538.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-			(at 336.55 548.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0V reference potential for simulation"
-			(at 336.55 546.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "caea86e4-2f34-4823-9079-398f199a4996")
-		)
-		(instances
-			(project "tecladooo-kicad"
-				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
-					(reference "#GND08")
 					(unit 1)
 				)
 			)
@@ -21365,7 +21525,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 467.36 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -21605,7 +21765,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 764.54 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -21761,7 +21921,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 269.24 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -21803,84 +21963,6 @@
 			(project "tecladooo-kicad"
 				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
 					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:0")
-		(at 214.63 532.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "28e8590e-0e69-4d2f-996f-fc853ce2f0bf")
-		(property "Reference" "#GND01"
-			(at 214.63 537.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 214.63 529.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 532.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-			(at 214.63 542.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0V reference potential for simulation"
-			(at 214.63 539.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "77167a40-15dc-4f7b-bff3-8eea3f047ed1")
-		)
-		(instances
-			(project "tecladooo-kicad"
-				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
-					(reference "#GND01")
 					(unit 1)
 				)
 			)
@@ -22001,7 +22083,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 368.3 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -22409,7 +22491,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 764.54 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -22782,84 +22864,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:0")
-		(at 257.81 528.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3f7f6a1d-bdaa-4dd4-afb4-7a256f218b1c")
-		(property "Reference" "#GND03"
-			(at 257.81 533.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 257.81 525.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 257.81 528.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-			(at 257.81 538.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0V reference potential for simulation"
-			(at 257.81 535.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "88be045a-9fe9-4a65-9057-f6ceb1f61d11")
-		)
-		(instances
-			(project "tecladooo-kicad"
-				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
-					(reference "#GND03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Ortho62:SK6812MINI_E")
 		(at 346.71 248.92 0)
 		(unit 1)
@@ -22974,7 +22978,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 566.42 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -23052,7 +23056,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 566.42 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -23214,7 +23218,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 665.48 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -23424,84 +23428,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:0")
-		(at 274.32 533.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "480c8f55-bcc6-4ccd-9720-8ba670713916")
-		(property "Reference" "#GND09"
-			(at 274.32 538.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 274.32 530.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 274.32 533.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-			(at 274.32 543.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0V reference potential for simulation"
-			(at 274.32 541.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c8f9f25a-a75f-4d91-9b48-c77eb2aa46d5")
-		)
-		(instances
-			(project "tecladooo-kicad"
-				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
-					(reference "#GND09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:L")
 		(at 203.2 527.05 90)
 		(unit 1)
@@ -23612,7 +23538,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 170.18 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -23828,6 +23754,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 359.41 553.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4f1ace9b-e16e-4234-9037-f832c4f1df97")
+		(property "Reference" "C3"
+			(at 363.22 552.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 363.22 554.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+			(at 360.3752 557.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 359.41 553.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 359.41 553.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c13fc15f-a703-42da-98ee-773d60e8ce82")
+		)
+		(pin "2"
+			(uuid "2de0741e-49d0-4e2b-a9ac-6c694cf6f2ec")
+		)
+		(instances
+			(project "tecladooo-kicad"
+				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Ortho62:Choc_V2")
 		(at 238.76 111.76 0)
 		(unit 1)
@@ -23936,7 +23944,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 269.24 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24017,7 +24025,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
 			(at 195.2752 534.67 0)
 			(hide yes)
 			(show_name no)
@@ -24505,7 +24513,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 665.48 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -24979,7 +24987,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 467.36 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -25057,7 +25065,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 665.48 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -25303,7 +25311,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 269.24 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -25345,6 +25353,88 @@
 			(project "tecladooo-kicad"
 				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
 					(reference "D45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 382.27 553.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "680dedd1-bfd5-4907-8fac-a77afd0bf00b")
+		(property "Reference" "C5"
+			(at 386.08 552.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 386.08 554.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+			(at 383.2352 557.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 382.27 553.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 382.27 553.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fdae092a-fa1d-4255-a749-e89cb087e6d9")
+		)
+		(pin "2"
+			(uuid "2520d4fa-b8c4-4be3-9d12-60488c0ff9c3")
+		)
+		(instances
+			(project "tecladooo-kicad"
+				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -25939,7 +26029,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 269.24 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -26173,7 +26263,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 71.12 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -26629,85 +26719,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:0")
-		(at 406.4 518.16 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7970bd68-1292-4e9d-9720-4253362a878e")
-		(property "Reference" "#GND07"
-			(at 411.48 518.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 405.13 518.1599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 406.4 518.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-			(at 416.56 518.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0V reference potential for simulation"
-			(at 414.02 518.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "00e60bbb-1480-46f7-a480-5f8d8ee9efe6")
-		)
-		(instances
-			(project "tecladooo-kicad"
-				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
-					(reference "#GND07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Ortho62:SK6812MINI_E")
 		(at 445.77 394.97 0)
 		(unit 1)
@@ -27068,7 +27079,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 368.3 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -27146,7 +27157,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 170.18 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -27536,7 +27547,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 467.36 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -27614,7 +27625,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 269.24 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -27662,84 +27673,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:0")
-		(at 262.89 544.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8226973b-9358-4ff8-855d-aee3f7e22d50")
-		(property "Reference" "#GND010"
-			(at 262.89 549.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 262.89 542.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 262.89 544.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-			(at 262.89 554.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0V reference potential for simulation"
-			(at 262.89 552.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b2b8a990-6f68-4013-8e80-5cb7f5f58012")
-		)
-		(instances
-			(project "tecladooo-kicad"
-				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
-					(reference "#GND010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Ortho62:Diode_1N4148")
 		(at 71.12 157.48 0)
 		(unit 1)
@@ -27770,7 +27703,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 71.12 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -28094,7 +28027,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 566.42 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -28250,7 +28183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 71.12 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -28814,7 +28747,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 764.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -28946,85 +28879,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:0")
-		(at 336.55 524.51 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9c667daf-c7b3-4fa2-913a-97ae61a78043")
-		(property "Reference" "#GND05"
-			(at 331.47 524.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 337.82 524.5099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 336.55 524.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-			(at 326.39 524.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0V reference potential for simulation"
-			(at 328.93 524.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "399bb01b-a8ce-4608-9306-a97fdefe6dbb")
-		)
-		(instances
-			(project "tecladooo-kicad"
-				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
-					(reference "#GND05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Ortho62:Choc_V2")
 		(at 337.82 43.18 0)
 		(unit 1)
@@ -29133,7 +28987,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 170.18 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -29211,7 +29065,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 269.24 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -29289,7 +29143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 764.54 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -30021,7 +29875,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 368.3 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -30099,7 +29953,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -30417,7 +30271,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 665.48 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -30573,7 +30427,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 665.48 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -30819,7 +30673,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 467.36 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -30861,6 +30715,88 @@
 			(project "tecladooo-kicad"
 				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
 					(reference "D51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 370.84 553.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b382d83a-42ce-4dcc-8cd6-b1472fcf35c9")
+		(property "Reference" "C4"
+			(at 374.65 552.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 374.65 554.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+			(at 371.8052 557.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370.84 553.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 370.84 553.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4bf8f911-c5c4-4f31-86e6-0105bdbcfff6")
+		)
+		(pin "2"
+			(uuid "04b95025-dcd5-447c-8900-eb9c3f3df303")
+		)
+		(instances
+			(project "tecladooo-kicad"
+				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -30981,7 +30917,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 71.12 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -31059,7 +30995,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 566.42 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -31537,7 +31473,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 71.12 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -32177,7 +32113,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:mcu_nice_nano"
+		(property "Footprint" "ScottoKeebs_MCU:Nice_Nano_V2"
 			(at 72.39 527.05 0)
 			(hide yes)
 			(show_name no)
@@ -32622,84 +32558,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:0")
-		(at 255.27 532.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd88a7d5-db04-4e9a-b7ad-10a1a2a378c7")
-		(property "Reference" "#GND02"
-			(at 255.27 537.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 255.27 529.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 255.27 532.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-			(at 255.27 542.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0V reference potential for simulation"
-			(at 255.27 539.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "54115707-a231-4a91-aac7-ee642d83fd26")
-		)
-		(instances
-			(project "tecladooo-kicad"
-				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
-					(reference "#GND02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Ortho62:SK6812MINI_E")
 		(at 544.83 336.55 0)
 		(unit 1)
@@ -32784,84 +32642,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:0")
-		(at 194.31 537.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d0099a05-0c3d-4dd6-9886-bc1e7560ba49")
-		(property "Reference" "#GND04"
-			(at 194.31 542.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 194.31 534.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 194.31 537.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-			(at 194.31 547.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0V reference potential for simulation"
-			(at 194.31 544.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c241a927-8c39-433e-ab97-5b1edb21aa25")
-		)
-		(instances
-			(project "tecladooo-kicad"
-				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
-					(reference "#GND04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Ortho62:Diode_1N4148")
 		(at 566.42 203.2 0)
 		(unit 1)
@@ -32892,7 +32672,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 566.42 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -33054,7 +32834,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 71.12 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -33384,7 +33164,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 368.3 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -33702,7 +33482,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 467.36 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -33958,7 +33738,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 368.3 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -34084,84 +33864,6 @@
 			(project "tecladooo-kicad"
 				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
 					(reference "LED32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:0")
-		(at 396.24 532.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e4ed30ba-e996-4871-9dd4-7b1b10ef48ea")
-		(property "Reference" "#GND06"
-			(at 396.24 537.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 396.24 529.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 396.24 532.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
-			(at 396.24 542.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0V reference potential for simulation"
-			(at 396.24 539.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6f2c00af-11b3-4a10-8473-595b4a7ccd69")
-		)
-		(instances
-			(project "tecladooo-kicad"
-				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
-					(reference "#GND06")
 					(unit 1)
 				)
 			)
@@ -34432,7 +34134,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 71.12 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -34672,7 +34374,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 467.36 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -34750,7 +34452,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 368.3 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -34828,7 +34530,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 368.3 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -35224,7 +34926,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 566.42 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -35302,7 +35004,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 764.54 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -35380,7 +35082,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ceoloide:diode_tht_sod123"
+		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
 			(at 665.48 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -35867,7 +35569,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
 			(at 405.13 517.1948 0)
 			(hide yes)
 			(show_name no)
