@@ -11,6 +11,164 @@
 		(comment 1 "Matrix and LED connectivity from Ergogen v0.5.1")
 	)
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -2120,6 +2278,17 @@
 		)
 		(uuid "2ab9f7cc-d6c6-44df-8d31-df1f8a1ea286")
 	)
+	(text "R2 (1M) and R3 (137k) were changed, the voltage devider is still at 5V, however with this values I can use the resistences that came in the mouser kit\n"
+		(exclude_from_sim no)
+		(at 185.674 548.64 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "2aef0b9d-93ab-42b0-9424-44eaa3d7574d")
+	)
 	(text "74AHCT1G125W5-7 | 3.3 V to 5 V data buffer"
 		(exclude_from_sim no)
 		(at 322.834 494.538 0)
@@ -2166,6 +2335,17 @@
 		)
 		(uuid "5f116c39-4b2a-4fe0-b2d6-09f47a2ef43a")
 	)
+	(text "C6 was added, if we need to increase the effective capacitanse"
+		(exclude_from_sim no)
+		(at 408.178 553.72 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "723cf304-0283-4f17-bb60-d433b9612185")
+	)
 	(text "Add battery connector, protection / power switch as required, and LED bypass capacitors.\nPower circuitry intentionally not populated in this base schematic."
 		(exclude_from_sim no)
 		(at 186.182 555.498 0)
@@ -2179,7 +2359,7 @@
 	)
 	(text "ALL CAPS HERE SHOUDL BE CERAMIC!!!!"
 		(exclude_from_sim no)
-		(at 397.256 557.022 0)
+		(at 352.298 569.468 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -2269,6 +2449,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1fde7d63-d742-4b22-9cf3-9dc80d68a065")
+	)
+	(junction
+		(at 382.27 547.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21616437-245a-44f5-813e-46b1caf96199")
 	)
 	(junction
 		(at 262.89 533.4)
@@ -6976,6 +7162,16 @@
 	)
 	(wire
 		(pts
+			(xy 382.27 547.37) (xy 393.7 547.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b357d397-ba00-4a37-86b5-24a6acb0705e")
+	)
+	(wire
+		(pts
 			(xy 673.1 180.34) (xy 678.18 180.34)
 		)
 		(stroke
@@ -7603,6 +7799,16 @@
 			(type default)
 		)
 		(uuid "cc4b1f22-4f5d-4b62-91f4-7528fe0972d1")
+	)
+	(wire
+		(pts
+			(xy 393.7 547.37) (xy 393.7 549.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc63808e-8933-4749-8763-ebdc817c85f1")
 	)
 	(wire
 		(pts
@@ -15755,6 +15961,28 @@
 			)
 		)
 	)
+	(global_label "VBAT"
+		(shape passive)
+		(at 144.78 529.59 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "9ecb1693-d9d1-42c3-b963-c9205f3cbcf3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 144.78 529.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "LED_24"
 		(shape passive)
 		(at 760.73 309.88 0)
@@ -15833,6 +16061,28 @@
 		(uuid "a0d020c0-fc15-480f-b071-b814798bca54")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 281.94 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 393.7 557.53 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "a1bca8be-facf-4304-baaf-d0e65f11a586")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 393.7 557.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18840,6 +19090,28 @@
 	)
 	(global_label "GND"
 		(shape passive)
+		(at 144.78 532.13 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "f09aa7b8-718f-4963-894d-237e25c52f8b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 144.78 532.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
 		(at 255.27 532.13 270)
 		(effects
 			(font
@@ -19463,7 +19735,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 764.54 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -19793,7 +20065,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 764.54 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -19871,7 +20143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 467.36 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -19949,7 +20221,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 170.18 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -20027,7 +20299,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 368.3 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -20183,7 +20455,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 566.42 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -20261,7 +20533,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 170.18 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -20423,7 +20695,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 170.18 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -20579,7 +20851,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 467.36 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -20813,7 +21085,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 269.24 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -21053,7 +21325,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 566.42 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -21131,7 +21403,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 665.48 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -21209,7 +21481,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 71.12 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -21279,7 +21551,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "51k"
 			(at 265.43 530.8599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21369,7 +21641,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 269.24 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -21525,7 +21797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 467.36 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -21765,7 +22037,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 764.54 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -21921,7 +22193,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 269.24 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -21963,6 +22235,88 @@
 			(project "tecladooo-kicad"
 				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 149.86 529.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26be9dec-3590-4ce0-b768-3fc315a2b223")
+		(property "Reference" "J1"
+			(at 152.4 529.5899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 152.4 532.1299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+			(at 149.86 529.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 529.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 149.86 529.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ff83ab3-e29c-4b10-bbc8-d21daed13ae6")
+		)
+		(pin "2"
+			(uuid "4f7bbe65-a4a7-4eb0-b16b-f438856d98aa")
+		)
+		(instances
+			(project "tecladooo-kicad"
+				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -22083,7 +22437,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 368.3 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -22491,7 +22845,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 764.54 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -22978,7 +23332,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 566.42 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -23056,7 +23410,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 566.42 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -23218,7 +23572,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 665.48 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -23459,7 +23813,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_Axial_L12.8mm_D5.8mm_P20.32mm_Horizontal_Fastron_HBCC"
+		(property "Footprint" "ceoloide:IFSC2020DEER1R5N01_HandSolder"
 			(at 203.2 527.05 0)
 			(hide yes)
 			(show_name no)
@@ -23538,7 +23892,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 170.18 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -23787,7 +24141,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 360.3752 557.53 0)
 			(hide yes)
 			(show_name no)
@@ -23944,7 +24298,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 269.24 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24025,7 +24379,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 195.2752 534.67 0)
 			(hide yes)
 			(show_name no)
@@ -24513,7 +24867,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 665.48 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -24987,7 +25341,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 467.36 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -25065,7 +25419,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 665.48 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -25311,7 +25665,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 269.24 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -25392,7 +25746,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 383.2352 557.53 0)
 			(hide yes)
 			(show_name no)
@@ -26029,7 +26383,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 269.24 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -26263,7 +26617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 71.12 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -26467,6 +26821,88 @@
 			(project "tecladooo-kicad"
 				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
 					(reference "LED8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 393.7 553.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "75cc7dda-f8af-4f60-8326-11c33b690c7c")
+		(property "Reference" "C6"
+			(at 397.51 552.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 397.51 554.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 394.6652 557.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 393.7 553.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 393.7 553.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d75a6eb-7902-4b34-bc07-91903736dfdd")
+		)
+		(pin "2"
+			(uuid "759e9131-a9ec-407a-9843-cee699ddfca6")
+		)
+		(instances
+			(project "tecladooo-kicad"
+				(path "/a82b86ae-b14d-4ebd-9f63-1868e62918a1"
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -27079,7 +27515,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 368.3 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -27157,7 +27593,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 170.18 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -27547,7 +27983,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 467.36 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -27625,7 +28061,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 269.24 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -27703,7 +28139,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 71.12 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -28027,7 +28463,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 566.42 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -28183,7 +28619,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 71.12 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -28747,7 +29183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 764.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -28987,7 +29423,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 170.18 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -29065,7 +29501,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 269.24 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -29143,7 +29579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 764.54 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -29875,7 +30311,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 368.3 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -29953,7 +30389,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 170.18 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -30271,7 +30707,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 665.48 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -30427,7 +30863,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 665.48 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -30673,7 +31109,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 467.36 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -30754,7 +31190,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 371.8052 557.53 0)
 			(hide yes)
 			(show_name no)
@@ -30917,7 +31353,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 71.12 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -30995,7 +31431,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 566.42 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -31473,7 +31909,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 71.12 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -31707,7 +32143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 170.18 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -31777,7 +32213,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "137k"
+		(property "Value" "6.8k"
 			(at 265.43 539.7499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32672,7 +33108,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 566.42 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -32834,7 +33270,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 71.12 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -33164,7 +33600,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 368.3 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -33482,7 +33918,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 467.36 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -33738,7 +34174,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 368.3 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -34134,7 +34570,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 71.12 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -34374,7 +34810,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 467.36 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -34452,7 +34888,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 368.3 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -34530,7 +34966,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 368.3 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -34926,7 +35362,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 566.42 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -35004,7 +35440,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 764.54 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -35082,7 +35518,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_Scotto:Diode_DO-35"
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 665.48 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -35569,7 +36005,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 405.13 517.1948 0)
 			(hide yes)
 			(show_name no)
